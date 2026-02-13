@@ -13,7 +13,7 @@ const heading = DM_Serif_Display({
 });
 
 export const metadata = {
-  title: "Your Website",
+  title: "Dr. Maya Reynolds",
   description: "Therapy Website",
 };
 

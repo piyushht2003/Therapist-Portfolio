@@ -25,7 +25,7 @@ export default function Hero() {
             for high-achieving adults ready to slow down and reconnect.
           </p>
 
-          <button className="mt-8 border border-primary px-6 py-3 cursor-pointer text-primary hover:bg-primary hover:text-white transition">
+          <button className="mt-8 border border-primary  px-6 py-3 cursor-pointer text-primary hover:bg-primary hover:text-white transition">
             Schedule a Consultation →
           </button>
         </div>
