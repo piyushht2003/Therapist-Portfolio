@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* =========================
+   DEEP SAGE THERAPIST THEME
+========================= */
+
+@theme {
+  --color-primary: #2F4F3E;
+  --color-secondary: #F6F1E9;
+  --color-accent: #C08A5D;
+  --color-dark: #2A2A2A;
+  --color-light: #FBF8F3;
+}
+
+@layer utilities {
+
+  .bg-primary { background-color: var(--color-primary); }
+  .bg-secondary { background-color: var(--color-secondary); }
+  .bg-accent { background-color: var(--color-accent); }
+  .bg-light { background-color: var(--color-light); }
+
+  .text-primary { color: var(--color-primary); }
+  .text-dark { color: var(--color-dark); }
+
+  .border-primary { border-color: var(--color-primary); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
